@@ -4,6 +4,7 @@ People often unvalue and overlook documentation so the hard work, skill and crea
 
 * **[Adyen](https://docs.adyen.com/developers)** - A clean developer portal and stylish API explorer.
 * **[Apiary](https://help.apiary.io/tools/embed/)** - A nice example of interactive documentation.
+* **[Awesome Code Docs](https://github.com/johnxie/awesome-code-docs)** - Deep-dive open-source tutorials with architecture diagrams, internals, and production patterns across AI agents and developer tools.
 * **[Auth0](https://auth0.com/docs/api/authentication?http#introduction)** - Really good API documentation.
 * **[Bonusly](https://bonusly.gelato.io/docs/versions/353215342023018198)** - Simple and interactive site built using [Gelato.io](https://gelato). What's not to like?
 * **[Box](https://developer.box.com/reference)** - An engaging API doc created using [ReadMe](https://readme.io) which offers user interactivity.
