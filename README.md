@@ -26,3 +26,4 @@ People often unvalue and overlook documentation so the hard work, skill and crea
 * **[Stripe](https://stripe.com/docs/api#intro)** - Stripe go a great job of providing copy-paste ready sample calls in their API reference guide.
 * **[Twilio](https://www.twilio.com/docs/)** - Twilio Docs have a really distinctive style with bold headings and colours to denote each section (green for API/SDKs, blue for Quickstart, yellow for tutorials) to make navigation easy. 
 * **[Vue.js](https://vuejs.org/v2/guide/index.html)** - Simple, clean and easy to navigate. Has a nice search feature which splits the search results.
+* **[Xquik](https://docs.xquik.com)** - REST API documentation for the Xquik X/Twitter automation platform. Built with Mintlify. Covers 40+ API endpoints, MCP server setup, webhook integration, OpenAPI spec, and interactive examples.
